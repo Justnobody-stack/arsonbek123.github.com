@@ -1,0 +1,28 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Katta sarlavha */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Kichik sarlavhalar */
+h2 {
+    color: #333;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+/* Matn ranglari */
+p {
+    color: #555;
+}
+
+/* Ro'yxat elementlari */
+li {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
